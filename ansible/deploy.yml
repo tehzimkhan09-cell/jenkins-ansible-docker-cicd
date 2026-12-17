@@ -1,0 +1,28 @@
+---
+- name: Deploy application using Docker
+  hosts: localhost
+  connection: local
+  gather_facts: false
+
+  vars:
+    image_name: portfolio-web
+
+  tasks:
+
+    - name: Build Docker image
+      community.docker.docker_image:
+        name: "{{ image_name }}"
+        tag: "{{ image_tag }}"
+        source: build
+        build:
+          path: "{{ playbook_dir }}/../app"
+
+    - name: Deploy application container
+      community.docker.docker_container:
+        name: portfolio-web
+        image: "{{ image_name }}:{{ image_tag }}"
+        state: started
+        recreate: true
+        restart_policy: unless-stopped
+        published_ports:
+          - "8081:80"
