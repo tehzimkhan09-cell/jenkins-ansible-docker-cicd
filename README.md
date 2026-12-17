@@ -88,7 +88,7 @@ How to Run
 
 Step 1: Clone Repository
 
-git clone https://github.com/YOUR-USERNAME/jenkins-ansible-docker-cicd.git
+git clone https://github.com/tehzimkhan09-cell/jenkins-ansible-docker-cicd.git
 
 cd jenkins-ansible-docker-cicd
 
@@ -104,7 +104,7 @@ Step 3: Configure Jenkins
 - Select Git.
 - Add your GitHub repository URL.
 - Set branch to "*/main".
-- Set script path to "Jenkinsfile".
+- Set script path to "jenkinsfile".
 
 Step 4: Run Pipeline
 
@@ -120,6 +120,20 @@ Expected Result
 
 The application should be successfully deployed using the automated Jenkins, Ansible and Docker workflow.
 
+## Project Screenshots
+
+### 01 Jenkins Pipline
+![01 Jenkins Pipeline](screenshots/01-jenkins-pipeline.png)
+
+### 02 Ansible Deployment
+![02 Ansible Deployment](screenshots/02-ansible-deployment.png)
+
+### 03 Docker Container 
+![03 Docker Container](screenshots/03-docker-container.png)
+
+### 04 Deployed Application
+![04 Deployed Application](screenshots/04-deployed-application.png)
+
 Skills Demonstrated
 
 - CI/CD pipeline fundamentals
@@ -133,4 +147,4 @@ Skills Demonstrated
 
 Author
 
-Cloud & Infrastructure Engineering Portfolio
+Tehzim Khan
